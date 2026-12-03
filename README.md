@@ -63,4 +63,4 @@ Relevant coursework: SQL, Data Mining, Data Visualization, Advanced Excel, Regre
 
 ---
 
-*Open to Business Analyst, Data Analyst, and Systems Analyst opportunities in the New York / New Jersey area.*
+*Open to Business Analyst, Data Analyst, and Revenue Analyst opportunities in the New York / New Jersey area.*
